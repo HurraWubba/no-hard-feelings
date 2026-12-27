@@ -1,0 +1,13 @@
+name = "Turbo for Distant Horizons"
+filename = "dhturbo-neoforge-1.21.1-1.7.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hPK04GEA/versions/rPnr3GJW/dhturbo-neoforge-1.21.1-1.7.2.jar"
+hash-format = "sha512"
+hash = "d7574b930f246a5a5a5a3f139f1b4188a00423f61cdb9f9c6caa8f71e985f7d41f381032a63e9fc58d8edd7ba0c5064c4056240dd757b5202be94c48d4f9128e"
+
+[update]
+[update.modrinth]
+mod-id = "hPK04GEA"
+version = "rPnr3GJW"
