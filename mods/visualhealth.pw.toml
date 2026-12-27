@@ -1,0 +1,13 @@
+name = "Visual Health"
+filename = "visualhealth-neoforge-1.21.1-2.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/X01iuqRJ/versions/rL7DXTI2/visualhealth-neoforge-1.21.1-2.0.4.jar"
+hash-format = "sha512"
+hash = "69aa5680cc3d757cebd416be974b8209e8656bf7cd7bc2e813c4798488b2c3d938b5f56736eacbb03bcc2b4284f28fe16c11c9b883c248512a45e43157d69e63"
+
+[update]
+[update.modrinth]
+mod-id = "X01iuqRJ"
+version = "rL7DXTI2"
