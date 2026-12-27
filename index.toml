@@ -6,6 +6,21 @@ hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
 metafile = true
 
 [[files]]
+file = "mods/aero_cam_sync.pw.toml"
+hash = "05d7fc1975485e44ed23c67f33d4f691523da2bacef29464f04433154929e6f8"
+metafile = true
+
+[[files]]
+file = "mods/aeronautics-propeller-blur.pw.toml"
+hash = "7fd99e9561534a62906b7692b6de79d947c36687490d7a8aee5c51d06f85ee12"
+metafile = true
+
+[[files]]
+file = "mods/aeronautics-wind-sound.pw.toml"
+hash = "980a23bd1d06f53cf9c912293cf0a9233c06c729d586c4e38fab26b6f4c125b7"
+metafile = true
+
+[[files]]
 file = "mods/alltheleaks.pw.toml"
 hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
@@ -66,8 +81,18 @@ hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-sable-mass-view.pw.toml"
+hash = "1e49251a57f6363ec88f7e04df5b001b658c9435f5bf5b2ed3b3bbb4693bb3ab"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
+metafile = true
+
+[[files]]
+file = "mods/create-tweaked-controllers.pw.toml"
+hash = "2c72104b4cf249d4f096f673293a41c199d611dc9b99a9055d463fa5cd90c7cd"
 metafile = true
 
 [[files]]
@@ -82,7 +107,7 @@ metafile = true
 
 [[files]]
 file = "mods/darkglint.pw.toml"
-hash = "6acac3fd2e3ecd347d6de8319911afb44bc4aa2260e73e7510b6223b8b620255"
+hash = "75dfcd24957f4b5feac67fec5f9605ad58d19c10407abc6ff0d3b161c8de1286"
 metafile = true
 
 [[files]]
@@ -161,6 +186,16 @@ hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
 metafile = true
 
 [[files]]
+file = "mods/jade-sable-compat.pw.toml"
+hash = "673bc79f4d42c7de3343a8e2933a3fbd355ba34e8a7ca06ffdae659bd57a8231"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "0a63a47d6ca498aa5b8af8304d397f0a2a9d3d911d48e71a1b949ed9df5e14ab"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "ceae33d762a9e4d3fda14f576fec5d00f93983cbfdee6aef27fe24e009937d78"
 metafile = true
@@ -208,6 +243,11 @@ metafile = true
 [[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
+metafile = true
+
+[[files]]
+file = "mods/not-enough-animations.pw.toml"
+hash = "bd9f244c4ae7f088bc66811cbacfeb8e9d75eeaf1b61e2b0f696a11d49936b85"
 metafile = true
 
 [[files]]
@@ -309,6 +349,98 @@ metafile = true
 file = "mods/what-are-they-up-to.pw.toml"
 hash = "9ce52d07c0c3d146a2a44f8bc187138ce7a5558a4e3ab540c86234702b6de274"
 metafile = true
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/bottom.png"
+hash = "61c39ecec1257d21ae0948919f03a3de929bbdd1101da35301d5bf7e7d834aaf"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/bottomnightsky.png"
+hash = "1e1d0836826923565a4289005cd6ff5dc8c76ab5be6412b38a143e352d2673c9"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/cloud1_bottom.png"
+hash = "36c99a40f0bcb1ced99b884cf697553c4c8be5f422f5d770387b4c7c2cd02cdb"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/east.png"
+hash = "506ff6c4e43f729f472ac256080a75803676db5a9433ecb4969d40a713d115bf"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/eastnightsky.png"
+hash = "5f3a88f26015e37ccc395ae1a39ade60229214081922065153e82c3c85b4e19b"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/north.png"
+hash = "9f282820415695233a6a2620182a48a88f7ecc6270c470a0381dd57b9a22ed12"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/northnightsky.png"
+hash = "8528c4264647d00b80536a1f3adc61e8d85d359caff9a9a19755f8f8b55c5b73"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/overworld_sky3.json"
+hash = "c338475dcd18eaea43a8144c18ba1dac8b7a890daa1a705fff8cd8949d21ad56"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/overworld_sky4.json"
+hash = "9a87eaae3ba094b450da13261c5be074f4afe84b0d17ff2f5ed99037b9d38fda"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_bottom.png"
+hash = "169b1be89c8c10f2b99c8f59f1cb4b9f3c1ac996380b9b19306fbe13be8bb32c"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_east.png"
+hash = "169b1be89c8c10f2b99c8f59f1cb4b9f3c1ac996380b9b19306fbe13be8bb32c"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_north.png"
+hash = "169b1be89c8c10f2b99c8f59f1cb4b9f3c1ac996380b9b19306fbe13be8bb32c"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_south.png"
+hash = "169b1be89c8c10f2b99c8f59f1cb4b9f3c1ac996380b9b19306fbe13be8bb32c"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_top.png"
+hash = "8a4c0c7b13e733e449f3a42589234f34c8f177672f321b79ce8ba0c09c1b94ad"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_west.png"
+hash = "169b1be89c8c10f2b99c8f59f1cb4b9f3c1ac996380b9b19306fbe13be8bb32c"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/south.png"
+hash = "6fd9e2126d35cde39f0595235afa624fa7ace38be10b2dbf192a2ef45ad9f8be"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/southnightsky.png"
+hash = "d96c9dbede3f27bbe9ea284ff6a7868a70d2475ab7a12f6747f7f97d7e3a94c7"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/top.png"
+hash = "856016cb256dd309ee05f7d423b54d16c225872ef86d3647bed6be767adcb286"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/topnightsky.png"
+hash = "d063a928938a0962abdb2e600738616719d1fe88141f22864b7f35faa433e4f1"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/west.png"
+hash = "decf97750a6e6c80f9eb92b996b709831288ed6784d44c75048352f5a5d42526"
+
+[[files]]
+file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/westnightsky.png"
+hash = "436e4f432d6c1bb8009bfee44e3f595c456c1d74cf9fa888474afc449ee994ea"
+
+[[files]]
+file = "resourcepacks/Vices Sky/pack.mcmeta"
+hash = "47ae07cfa5a02e4f556671648f64bf62a2ad66ecdb292cf9fa26c800b3249079"
+
+[[files]]
+file = "resourcepacks/Vices Sky/pack.png"
+hash = "2e40a03cbae9d4ec6d406f42c6ca2cf76ad6a7a03e27f226da20f4d8bee09bc9"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 2,
+  "type": "square-textured",
+  "textures": {
+    "top": "fabricskyboxes:sky/topnightsky.png",
+    "bottom": "fabricskyboxes:sky/bottomnightsky.png",
+    "north": "fabricskyboxes:sky/northnightsky.png",
+    "south": "fabricskyboxes:sky/southnightsky.png",
+    "east": "fabricskyboxes:sky/eastnightsky.png",
+    "west": "fabricskyboxes:sky/westnightsky.png"
+  },
+  "properties": {
+    "fade": {
+      "startFadeIn": 11615,
+      "endFadeIn": 13805,
+      "startFadeOut": 22550,
+      "endFadeOut": 450
+    },
+    "shouldRotate": false,
+    "rotation": {
+      "axis": [
+        0.0,
+        0.0,
+        180.0
+      ]
+    }
+  },
+  "conditions": {
+    "worlds": [
+      "minecraft:overworld"
+    ]
+  },
+    "blend": {
+	"type": "screen"
+  }
+}
