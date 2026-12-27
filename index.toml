@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "9f621a3aafd9e429f5df9126f84fb01b0727414c0c7b685007b317647d1ce948"
+hash = "6dff598658224fb6f498546ff5ff4cf31ab41277aadc350526d57669bddeaa20"
 
 [[files]]
 file = "config/createschematichelper-client.toml"
