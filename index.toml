@@ -206,11 +206,6 @@ hash = "44220acd2c8e47d60804de0f538f7d9199305a420802201b2e93c9ce7386828f"
 metafile = true
 
 [[files]]
-file = "mods/kiloton.pw.toml"
-hash = "e99f2a939434a3ab101bf836fe1ff8f4d45f5ef7e6229e7dfdf715e906400c4b"
-metafile = true
-
-[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
@@ -293,11 +288,6 @@ metafile = true
 [[files]]
 file = "mods/sable.pw.toml"
 hash = "00838cfa74376ea3a0cf52292d541f6a03f782ed0c2391211b3275a19984566d"
-metafile = true
-
-[[files]]
-file = "mods/saturnxcore.pw.toml"
-hash = "92fd55159a4424f01a218834de1d933f8139c86b0dbf99dd80d7a8105d4a059a"
 metafile = true
 
 [[files]]
