@@ -44,6 +44,11 @@ hash = "eacf1448a13b8df46bcb39e78ad164be69c4b199269255da6df38768bbe48c30"
 metafile = true
 
 [[files]]
+file = "mods/amplified-nether.pw.toml"
+hash = "9efd2467725934e660f256346950d4e10ca44f034475ce8909a29fe0790dd5cc"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
@@ -59,8 +64,23 @@ hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
 metafile = true
 
 [[files]]
+file = "mods/bclib-neoforge.pw.toml"
+hash = "57cf2adb41f0a1c6d9534d6827806ec383b0ff8e6d2305a1697248fda0287e13"
+metafile = true
+
+[[files]]
 file = "mods/better-compatibility-checker.pw.toml"
 hash = "7c3b1f4819e8a3b88cadd8ed968d74491c71f504738dd0f2cd60f3ff40d80f72"
+metafile = true
+
+[[files]]
+file = "mods/betterend-neoforge.pw.toml"
+hash = "e1acf477c93eb50a62faebe0ff116709c0893422a831e19aee7ee5ccf2a81a68"
+metafile = true
+
+[[files]]
+file = "mods/betternether-neoforge.pw.toml"
+hash = "13c947d909a5765eaa86d3c07005e99a0d4d07005c279c5580b302d5a69cba40"
 metafile = true
 
 [[files]]
@@ -434,6 +454,11 @@ hash = "15962183bec2468058c70e87aa32e902a08489b0f86741088cdc9aa958ba4931"
 metafile = true
 
 [[files]]
+file = "mods/true-ending.pw.toml"
+hash = "01ceaadc4312cec47b35c619dec9875fd5600e81202980afe79f27c91d6ac311"
+metafile = true
+
+[[files]]
 file = "mods/turbo-for-distant-horizons.pw.toml"
 hash = "4e0e10bdefb898d48dc927da16e46b8c0f697b8a0716aae3f506d823cfcf2775"
 metafile = true
@@ -461,6 +486,16 @@ metafile = true
 [[files]]
 file = "mods/when-dungeons-arise.pw.toml"
 hash = "485906ff55a5d6ad06070abb80663d6adadc3e4b32f8b52240d8596e7aaef9fa"
+metafile = true
+
+[[files]]
+file = "mods/worldweaver-neoforge.pw.toml"
+hash = "5f8e0a5b7387198a03a60fca21d36c67ecb19ac1e06f3e10d8b072f681aa7ec7"
+metafile = true
+
+[[files]]
+file = "mods/wunderlib-neoforge.pw.toml"
+hash = "98bb64a128df01ee47e8814acba00c72c298b3f69bb543de90e915b111c2b4ac"
 metafile = true
 
 [[files]]
