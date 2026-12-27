@@ -450,7 +450,7 @@ metafile = true
 
 [[files]]
 file = "mods/ssrd.pw.toml"
-hash = "95d17691e0f204a163e0735ee82542359037a14a2d540a722007c9afc70cfc57"
+hash = "72c0006d8fa06dcec2be4233963309ce6d58269ea54fd5980c7f980120422a8a"
 metafile = true
 
 [[files]]
