@@ -14,6 +14,10 @@ file = "config/modernfix-mixins.properties"
 hash = "db70660c624ea97aefa00b8bd66e9dba2ea12e1aca4d7b95fc3fa2a56fb16273"
 
 [[files]]
+file = "config/moogs_structures.json"
+hash = "f719a535182deb894858d872b57ecbef23485edcbd2bf94ad819bc82d3d63ce3"
+
+[[files]]
 file = "config/wover/client.json"
 hash = "31bd20b0816bd8e393413d3278666a0a21e2d45b33fac5f60f17413f3afc7a26"
 
