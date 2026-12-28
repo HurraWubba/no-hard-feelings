@@ -10,6 +10,10 @@ hash = "2a46158b731ab8c9b75bd50abc5c4307f7134fd07b8f115b5149edf60b675368"
 preserve = true
 
 [[files]]
+file = "config/modernfix-mixins.properties"
+hash = "db70660c624ea97aefa00b8bd66e9dba2ea12e1aca4d7b95fc3fa2a56fb16273"
+
+[[files]]
 file = "config/wover/client.json"
 hash = "31bd20b0816bd8e393413d3278666a0a21e2d45b33fac5f60f17413f3afc7a26"
 
