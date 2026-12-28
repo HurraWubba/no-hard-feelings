@@ -234,6 +234,16 @@ hash = "b63999aa63a273098f42e22d8d5018c8617b8e2babdffc752d9aad3eefaaa76d"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-mekanism-compatibility.pw.toml"
+hash = "ee6117ffe4f55e4d01eae338487ec52295ab6703d82809ce56fd76c8c1e4e3a9"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-mekanism-weight.pw.toml"
+hash = "0a6599167b54d0cd95e4c1fb392d808961e95b6745f62175265bfb3841bd5002"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics-sable-mass-view.pw.toml"
 hash = "1e49251a57f6363ec88f7e04df5b001b658c9435f5bf5b2ed3b3bbb4693bb3ab"
 metafile = true
@@ -354,6 +364,11 @@ hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
 metafile = true
 
 [[files]]
+file = "mods/extended-ae.pw.toml"
+hash = "03494a76b42b1b79e4d36a93317b8e884cafdb7e08f6103ce47ecd4e4df57645"
+metafile = true
+
+[[files]]
 file = "mods/fairylights.pw.toml"
 hash = "a545e104e9c54132fe064de7e97f9ffcd41787f2474e0486d523448d2f14b0e3"
 metafile = true
@@ -396,6 +411,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
+file = "mods/glodium.pw.toml"
+hash = "8b30d03470cc27030f42b6719cdb8975f163ed336fc8592f0277a4291bb08aec"
 metafile = true
 
 [[files]]
@@ -561,6 +581,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism.pw.toml"
 hash = "22a4a8dafa79977f3459968c593fea7bc466c386e718b8bf6ca91a26f4b93909"
+metafile = true
+
+[[files]]
+file = "mods/merequester.pw.toml"
+hash = "b93a8c2cb2ec7515207f9ad906cb9a500744f7d270c6409ddbf2dd1a02640daa"
 metafile = true
 
 [[files]]
