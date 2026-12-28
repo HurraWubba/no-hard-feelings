@@ -599,16 +599,6 @@ hash = "bd9f244c4ae7f088bc66811cbacfeb8e9d75eeaf1b61e2b0f696a11d49936b85"
 metafile = true
 
 [[files]]
-file = "mods/nuit-interop.pw.toml"
-hash = "cdc359ad4996d0fac1ba6c6252615c8f9955f25ce4d06d312569540e5de88cc8"
-metafile = true
-
-[[files]]
-file = "mods/nuit.pw.toml"
-hash = "15126598129d1c4d89166e1d326a2120c959d9446ab51b6855e5f82057114b81"
-metafile = true
-
-[[files]]
 file = "mods/observable.pw.toml"
 hash = "3e477c97729015ac6184c0b56cb148947b7c0dc5cca764336ee96719f05f05e6"
 metafile = true
@@ -842,98 +832,6 @@ metafile = true
 file = "mods/yungs-better-strongholds.pw.toml"
 hash = "03084966c05070b5c4b17cd89234f3c0d813940a2d76b405a6699deac10a0ab8"
 metafile = true
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/bottom.png"
-hash = "61c39ecec1257d21ae0948919f03a3de929bbdd1101da35301d5bf7e7d834aaf"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/bottomnightsky.png"
-hash = "1e1d0836826923565a4289005cd6ff5dc8c76ab5be6412b38a143e352d2673c9"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/cloud1_bottom.png"
-hash = "36c99a40f0bcb1ced99b884cf697553c4c8be5f422f5d770387b4c7c2cd02cdb"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/east.png"
-hash = "506ff6c4e43f729f472ac256080a75803676db5a9433ecb4969d40a713d115bf"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/eastnightsky.png"
-hash = "5f3a88f26015e37ccc395ae1a39ade60229214081922065153e82c3c85b4e19b"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/north.png"
-hash = "9f282820415695233a6a2620182a48a88f7ecc6270c470a0381dd57b9a22ed12"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/northnightsky.png"
-hash = "8528c4264647d00b80536a1f3adc61e8d85d359caff9a9a19755f8f8b55c5b73"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/overworld_sky3.json"
-hash = "c338475dcd18eaea43a8144c18ba1dac8b7a890daa1a705fff8cd8949d21ad56"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/overworld_sky4.json"
-hash = "9a87eaae3ba094b450da13261c5be074f4afe84b0d17ff2f5ed99037b9d38fda"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_bottom.png"
-hash = "169b1be89c8c10f2b99c8f59f1cb4b9f3c1ac996380b9b19306fbe13be8bb32c"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_east.png"
-hash = "169b1be89c8c10f2b99c8f59f1cb4b9f3c1ac996380b9b19306fbe13be8bb32c"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_north.png"
-hash = "169b1be89c8c10f2b99c8f59f1cb4b9f3c1ac996380b9b19306fbe13be8bb32c"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_south.png"
-hash = "169b1be89c8c10f2b99c8f59f1cb4b9f3c1ac996380b9b19306fbe13be8bb32c"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_top.png"
-hash = "8a4c0c7b13e733e449f3a42589234f34c8f177672f321b79ce8ba0c09c1b94ad"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/sky_sunflare_west.png"
-hash = "169b1be89c8c10f2b99c8f59f1cb4b9f3c1ac996380b9b19306fbe13be8bb32c"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/south.png"
-hash = "6fd9e2126d35cde39f0595235afa624fa7ace38be10b2dbf192a2ef45ad9f8be"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/southnightsky.png"
-hash = "d96c9dbede3f27bbe9ea284ff6a7868a70d2475ab7a12f6747f7f97d7e3a94c7"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/top.png"
-hash = "856016cb256dd309ee05f7d423b54d16c225872ef86d3647bed6be767adcb286"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/topnightsky.png"
-hash = "d063a928938a0962abdb2e600738616719d1fe88141f22864b7f35faa433e4f1"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/west.png"
-hash = "decf97750a6e6c80f9eb92b996b709831288ed6784d44c75048352f5a5d42526"
-
-[[files]]
-file = "resourcepacks/Vices Sky/assets/fabricskyboxes/sky/westnightsky.png"
-hash = "436e4f432d6c1bb8009bfee44e3f595c456c1d74cf9fa888474afc449ee994ea"
-
-[[files]]
-file = "resourcepacks/Vices Sky/pack.mcmeta"
-hash = "47ae07cfa5a02e4f556671648f64bf62a2ad66ecdb292cf9fa26c800b3249079"
-
-[[files]]
-file = "resourcepacks/Vices Sky/pack.png"
-hash = "2e40a03cbae9d4ec6d406f42c6ca2cf76ad6a7a03e27f226da20f4d8bee09bc9"
 
 [[files]]
 file = "shaderpacks/complementary-reimagined.pw.toml"
