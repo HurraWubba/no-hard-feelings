@@ -439,11 +439,6 @@ hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
 metafile = true
 
 [[files]]
-file = "mods/handcrafted.pw.toml"
-hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
-metafile = true
-
-[[files]]
 file = "mods/iceberg.pw.toml"
 hash = "43fe9bbdb4036ffb0e9e1ece1693c17b49b02bdbeb4188c39b819424d3a152ac"
 metafile = true
@@ -539,11 +534,6 @@ hash = "0c961c709297bcc89f2f07e1eb1049e4d21a331adb020f1786e5a9a0883e037c"
 metafile = true
 
 [[files]]
-file = "mods/macaws-byg-bwg.pw.toml"
-hash = "a97c439a11fee5e812f723150079a36acfb3e3dfa5ac4614630bbb0b87b06356"
-metafile = true
-
-[[files]]
 file = "mods/macaws-doors.pw.toml"
 hash = "b00f8b696187f092a939b7bbbf2ad2f249665776465bac594e2d0f4f37d36dc4"
 metafile = true
@@ -564,23 +554,8 @@ hash = "87366a5d82152829103539d930ad9c0e8edbd5a917f65657db76f718f5296927"
 metafile = true
 
 [[files]]
-file = "mods/macaws-paths-and-pavings.pw.toml"
-hash = "e04b1ac906167721ae2696ec837be362e6d6da252e8bc5c0bac29974fbae0461"
-metafile = true
-
-[[files]]
 file = "mods/macaws-roofs.pw.toml"
 hash = "b5f1c37740051774214d8dd035df9bac68ddd4d8c71ed8949fdaabd5949829de"
-metafile = true
-
-[[files]]
-file = "mods/macaws-stairs.pw.toml"
-hash = "abae13cbccdb8789a929cc4d2f9fc38f93ef6bb9082a87f931fcef1b1695cbe6"
-metafile = true
-
-[[files]]
-file = "mods/macaws-trapdoors.pw.toml"
-hash = "4a1f84dbcd179fa481a4d0e5f45da24415158d373117348d4438eaceff4f5fcc"
 metafile = true
 
 [[files]]
@@ -626,11 +601,6 @@ metafile = true
 [[files]]
 file = "mods/moogs-structure-lib.pw.toml"
 hash = "1b0cda4e061c5434ad36996a5c216e39ce1ba049add05c3d078cec2b4d2e01f1"
-metafile = true
-
-[[files]]
-file = "mods/moogs-voyager-structures.pw.toml"
-hash = "5a25dcfd9397f40ce4daab3d15e328f20d915f58c18b7c5a5303257672315306"
 metafile = true
 
 [[files]]
