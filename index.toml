@@ -744,11 +744,6 @@ hash = "7815e5a589de0c02a62ae83590e1f75f4d0c269e48f2435ce2ac448976ddf49f"
 metafile = true
 
 [[files]]
-file = "mods/sable-lag-fix.pw.toml"
-hash = "6ad63c7d3c371f05556994f4f78ce7518959402a35f590e9ed122e692f8e676d"
-metafile = true
-
-[[files]]
 file = "mods/sable.pw.toml"
 hash = "00838cfa74376ea3a0cf52292d541f6a03f782ed0c2391211b3275a19984566d"
 metafile = true
