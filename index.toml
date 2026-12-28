@@ -9,6 +9,11 @@ file = "config/createschematichelper-client.toml"
 hash = "2a46158b731ab8c9b75bd50abc5c4307f7134fd07b8f115b5149edf60b675368"
 
 [[files]]
+file = "mods/addonslib.pw.toml"
+hash = "487344fb90cd5c294e8b6e8922ce7cfd436d78b1b8880b5029046aa419d5d277"
+metafile = true
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
 metafile = true
@@ -269,6 +274,11 @@ hash = "afbf995d300c4337cc36704087731f5c9a3d7bc49f9110bcfe72b9c345f24bd7"
 metafile = true
 
 [[files]]
+file = "mods/handcrafted.pw.toml"
+hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
+metafile = true
+
+[[files]]
 file = "mods/iceberg.pw.toml"
 hash = "43fe9bbdb4036ffb0e9e1ece1693c17b49b02bdbeb4188c39b819424d3a152ac"
 metafile = true
@@ -349,6 +359,36 @@ hash = "3007a93d57ed086b0b9edb4e486afd00f35113cb06fda44fea6724afc6074b8c"
 metafile = true
 
 [[files]]
+file = "mods/macaws-byg-bwg.pw.toml"
+hash = "a97c439a11fee5e812f723150079a36acfb3e3dfa5ac4614630bbb0b87b06356"
+metafile = true
+
+[[files]]
+file = "mods/macaws-doors.pw.toml"
+hash = "b00f8b696187f092a939b7bbbf2ad2f249665776465bac594e2d0f4f37d36dc4"
+metafile = true
+
+[[files]]
+file = "mods/macaws-lights-and-lamps.pw.toml"
+hash = "87366a5d82152829103539d930ad9c0e8edbd5a917f65657db76f718f5296927"
+metafile = true
+
+[[files]]
+file = "mods/macaws-paths-and-pavings.pw.toml"
+hash = "e04b1ac906167721ae2696ec837be362e6d6da252e8bc5c0bac29974fbae0461"
+metafile = true
+
+[[files]]
+file = "mods/macaws-roofs.pw.toml"
+hash = "b5f1c37740051774214d8dd035df9bac68ddd4d8c71ed8949fdaabd5949829de"
+metafile = true
+
+[[files]]
+file = "mods/macaws-windows.pw.toml"
+hash = "450ed5663bf1d12ffddc78eda5aa56cb7808cbdac6db8102d18461361aaa555f"
+metafile = true
+
+[[files]]
 file = "mods/mekanism-generators.pw.toml"
 hash = "ea216db4f83ab5b784865c18848f928235f2a9e2e3a73171de73f7ae672cc7e9"
 metafile = true
@@ -376,6 +416,11 @@ metafile = true
 [[files]]
 file = "mods/moogs-voyager-structures.pw.toml"
 hash = "5a25dcfd9397f40ce4daab3d15e328f20d915f58c18b7c5a5303257672315306"
+metafile = true
+
+[[files]]
+file = "mods/moonlight.pw.toml"
+hash = "a431385917783360aa1fb7ab5bea3bcef7c759cc09bf892fed91b3dc4c7f1c70"
 metafile = true
 
 [[files]]
@@ -454,6 +499,11 @@ hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
 metafile = true
 
 [[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "c0b066684294c33972d562e0cb08ea17b2d31bcf86cd1d6c63b8e968f0eac7a2"
+metafile = true
+
+[[files]]
 file = "mods/rpl.pw.toml"
 hash = "7815e5a589de0c02a62ae83590e1f75f4d0c269e48f2435ce2ac448976ddf49f"
 metafile = true
@@ -501,6 +551,11 @@ metafile = true
 [[files]]
 file = "mods/ssrd.pw.toml"
 hash = "72c0006d8fa06dcec2be4233963309ce6d58269ea54fd5980c7f980120422a8a"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "3b08342102beffbefd944c9da1ee079193d0d9f7cbe430bbc3582a51f693fa68"
 metafile = true
 
 [[files]]
