@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/alltheleaks.json"
+hash = "27b56b25d952c4181fe02529517372e7a6dd8d7fbdd42673a148a20400c480a0"
+
+[[files]]
 file = "config/bcc-common.toml"
 hash = "4727d2fd894b100a489a0bc02264cf9a758393e48859332f2355166a401b482a"
 
