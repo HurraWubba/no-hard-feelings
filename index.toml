@@ -7,6 +7,16 @@ hash = "6dff598658224fb6f498546ff5ff4cf31ab41277aadc350526d57669bddeaa20"
 [[files]]
 file = "config/createschematichelper-client.toml"
 hash = "2a46158b731ab8c9b75bd50abc5c4307f7134fd07b8f115b5149edf60b675368"
+preserve = true
+
+[[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "377c3fb857c5be7c1fa2ff112592021a96508c7a72d4dc65ad5f49aef6296c8a"
+preserve = true
+
+[[files]]
+file = "config/wover/client.json"
+hash = "31bd20b0816bd8e393413d3278666a0a21e2d45b33fac5f60f17413f3afc7a26"
 
 [[files]]
 file = "mods/addonslib.pw.toml"
@@ -31,6 +41,11 @@ metafile = true
 [[files]]
 file = "mods/aeronautics-wind-sound.pw.toml"
 hash = "980a23bd1d06f53cf9c912293cf0a9233c06c729d586c4e38fab26b6f4c125b7"
+metafile = true
+
+[[files]]
+file = "mods/alexs-mobs-continued-delight.pw.toml"
+hash = "88d2fabeace0763014bb9c618d4a1c45d8c4cd1350a55812d4be0dca08263556"
 metafile = true
 
 [[files]]
@@ -59,6 +74,11 @@ hash = "716d930feff599bf9ce732e05979fbae8025dc8a3c13ccf4f1cb207a70883bc6"
 metafile = true
 
 [[files]]
+file = "mods/applied-cooking.pw.toml"
+hash = "b744cf0b8c1f6240369abe6505d606aa211c8632c9a66fd5021b82aeda224693"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "21347d7f9c96cebacb7238dbef2670e2906a11572606016c8184e9485947dacc"
 metafile = true
@@ -79,6 +99,11 @@ hash = "7c3b1f4819e8a3b88cadd8ed968d74491c71f504738dd0f2cd60f3ff40d80f72"
 metafile = true
 
 [[files]]
+file = "mods/better-than-mending.pw.toml"
+hash = "12b0b7e34d631a5f2b6a544bb0a549d48201671feac81a9ce0766db091adbd6e"
+metafile = true
+
+[[files]]
 file = "mods/betterend-neoforge.pw.toml"
 hash = "e1acf477c93eb50a62faebe0ff116709c0893422a831e19aee7ee5ccf2a81a68"
 metafile = true
@@ -94,8 +119,38 @@ hash = "1dbd2c1947c59c327d4e24bd8e640aaea088b6f41a67fbab7690f94425bd5b88"
 metafile = true
 
 [[files]]
+file = "mods/blur-plus.pw.toml"
+hash = "a73d8679c4bfd8fcb09b3c1397ee437fe22486db2a5819fad0a5a09fb281d952"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "68d6016fa3707c434b3aca5db041c7518c70feb53d0183faa2502cc6efd4c827"
+metafile = true
+
+[[files]]
+file = "mods/botany-pots-tiers.pw.toml"
+hash = "8e758ed38737dd631d0b82306d0c29c534ae9cc5e1afb865f30e7bc875ed5b20"
+metafile = true
+
+[[files]]
+file = "mods/botany-pots.pw.toml"
+hash = "da045434a9f317ecfef588e409566b6679c76eed01ddc3a0652edce203113a68"
+metafile = true
+
+[[files]]
+file = "mods/botany-trees.pw.toml"
+hash = "75ee5511e4bb37c0f13486e2a550bea43dcf630f38201b4c61a1ae284cbccf94"
+metafile = true
+
+[[files]]
+file = "mods/cha-s.pw.toml"
+hash = "d247225bc80093b39859cbaa9bd057ae4c9e97ad3afbbf574a3b04862a35d461"
+metafile = true
+
+[[files]]
+file = "mods/charm-of-undying.pw.toml"
+hash = "bf0c5cf4279509496b9763b7f04449862fbc7277da2c7d368c8caa439c7c3e65"
 metafile = true
 
 [[files]]
@@ -124,8 +179,18 @@ hash = "36f2f6e74b7dbeccb504572d47006582207544fa234a095093b97adfc7ecd5ac"
 metafile = true
 
 [[files]]
+file = "mods/connected-glass.pw.toml"
+hash = "871e8644c940e786d51d971a782a5aa1992b5a0a5e5370ab982e4514f644c4bd"
+metafile = true
+
+[[files]]
 file = "mods/controlling.pw.toml"
 hash = "457183ffa57dbc41080df031a87117e511b6d5fa5c488bf21bbd2c02cb0c919b"
+metafile = true
+
+[[files]]
+file = "mods/cooking-for-blockheads.pw.toml"
+hash = "529db3d713e4ab48e128f74841f6f90f0f1aed44b57fdb1cc9475de69b59b77a"
 metafile = true
 
 [[files]]
@@ -194,8 +259,18 @@ hash = "928ff43562ac66871ebfbf2085c2bbd6a81a4c7d80a8a5ce69f3529f3efb6911"
 metafile = true
 
 [[files]]
+file = "mods/ct-overhaul-village.pw.toml"
+hash = "c5fca9eb7028486e6d9f71823077465e22946031968f8cc0ede491d317978394"
+metafile = true
+
+[[files]]
 file = "mods/cupboard.pw.toml"
 hash = "b3f22835a88837e84d2a37277a17c4e4078780bd06763947a8efd1b461da7199"
+metafile = true
+
+[[files]]
+file = "mods/curios.pw.toml"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
@@ -234,8 +309,18 @@ hash = "88b9e727611f06350c407aeb4ccb41207b5058fef127abe0ff24c13505618aaf"
 metafile = true
 
 [[files]]
+file = "mods/ender-crop-regrown.pw.toml"
+hash = "5b5f4b0d936156b242e0145a60735108ac25a1140096193580779dcc8991833a"
+metafile = true
+
+[[files]]
 file = "mods/ender-trigon-unofficial.pw.toml"
 hash = "ec3372cb2d70f0b63e6784dc75974a6e6616d3cb2d40f8c49fe7d10104fd0fcb"
+metafile = true
+
+[[files]]
+file = "mods/endrem.pw.toml"
+hash = "43e084efa5f7f4d41eb1c27c998029cf79d403549c8721e7621f650558f94c6e"
 metafile = true
 
 [[files]]
@@ -246,6 +331,16 @@ metafile = true
 [[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "0670ca65c7208aa8211883fae30c935f53cad38196aac46723b10e7bbc695113"
+metafile = true
+
+[[files]]
+file = "mods/fairylights.pw.toml"
+hash = "a545e104e9c54132fe064de7e97f9ffcd41787f2474e0486d523448d2f14b0e3"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight.pw.toml"
+hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
 
 [[files]]
@@ -261,6 +356,16 @@ metafile = true
 [[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
+metafile = true
+
+[[files]]
+file = "mods/flux-networks.pw.toml"
+hash = "ad8209e472d463c9fcd19ca708fcd9c1a4a1bc69c9f0ca22efeacb414e9ab7a8"
+metafile = true
+
+[[files]]
+file = "mods/framework.pw.toml"
+hash = "dd0153bc05a3ffc8592dfaf35b4e8014127e6e1b352d7c18462d49a1ed7a5035"
 metafile = true
 
 [[files]]
@@ -331,6 +436,11 @@ metafile = true
 [[files]]
 file = "mods/just-enough-resources-jer.pw.toml"
 hash = "17823abb92b0fa339dcfaeb73b188eec80fb968ba9f64f47abf8637073c234c6"
+metafile = true
+
+[[files]]
+file = "mods/kleeslabs.pw.toml"
+hash = "239ce94d468f02f6ace4c69e171a5668138a143936e313992635cb3d2a2a5a8c"
 metafile = true
 
 [[files]]
@@ -434,6 +544,11 @@ hash = "300d0f4c19cf41ec5e95c5b9c8f71b07721bdb4cd0375201a037755ddecd7113"
 metafile = true
 
 [[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "2f41a9e7ec737f03e34a668a435123bc0fe0e9007a334241678bb447895b1f43"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "6f58d8d46e899edf8825be7debebe72ce0f78eac9c415d886509f6de019078d7"
 metafile = true
@@ -454,8 +569,18 @@ hash = "a431385917783360aa1fb7ab5bea3bcef7c759cc09bf892fed91b3dc4c7f1c70"
 metafile = true
 
 [[files]]
+file = "mods/more-red.pw.toml"
+hash = "f978224776c543bba4eda79ab3352f00b9eafd72e24167474775e2c130527313"
+metafile = true
+
+[[files]]
 file = "mods/mouse-tweaks.pw.toml"
 hash = "6bc414cc0f2d4c078fe83f384d786343f701f371d657c5279b5b0df1595804bd"
+metafile = true
+
+[[files]]
+file = "mods/mrcrayfishs-gun-mod-unofficial.pw.toml"
+hash = "1ec7c366cedf8704f63c846d5b517947a32faa0ba9b8a4d0c79ed3a5c0dff7a1"
 metafile = true
 
 [[files]]
@@ -524,6 +649,11 @@ hash = "d465abcc806c0d4fdeefb6a5e774cca4fff0ffd27d7c75954ab4688f4c9eaf05"
 metafile = true
 
 [[files]]
+file = "mods/ranged-pumps.pw.toml"
+hash = "b161bd67dce0c3bb51ec6951edda6e129aa90d611766f21494d97ab985fd8467"
+metafile = true
+
+[[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
 metafile = true
@@ -579,8 +709,23 @@ hash = "593fa7b30ab016aa45be07bd6bef3a9f160ed0f24689850d60bf84995d69b843"
 metafile = true
 
 [[files]]
+file = "mods/spelunkers-charm-ii.pw.toml"
+hash = "6f681ba28467488d73c8089be9c8084a35b85c13bce82dc4075196cc31d7ba2d"
+metafile = true
+
+[[files]]
 file = "mods/ssrd.pw.toml"
 hash = "72c0006d8fa06dcec2be4233963309ce6d58269ea54fd5980c7f980120422a8a"
+metafile = true
+
+[[files]]
+file = "mods/storagedrawers.pw.toml"
+hash = "1d277d4c4d8f3abc49176d3b029584b70d92dcb9b89cf2cf6094e674fe9885c8"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "2a116c1b47f5c4122701176acf588bf4818b04640121da6f069ed0428e798029"
 metafile = true
 
 [[files]]
@@ -631,6 +776,11 @@ metafile = true
 [[files]]
 file = "mods/when-dungeons-arise.pw.toml"
 hash = "485906ff55a5d6ad06070abb80663d6adadc3e4b32f8b52240d8596e7aaef9fa"
+metafile = true
+
+[[files]]
+file = "mods/wither-skeleton-tweaks.pw.toml"
+hash = "2357fab7fbced8775e6d009832e9a9ff85eeadceb2c3a44c690c22af1cfb70fc"
 metafile = true
 
 [[files]]

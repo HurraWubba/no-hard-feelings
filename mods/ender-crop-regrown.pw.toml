@@ -1,0 +1,13 @@
+name = "Ender Crop: Regrown"
+filename = "endercrop-regrown-1.21.1-2026.11.10.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4zpLYYYu/versions/cJcBRNo5/endercrop-regrown-1.21.1-2026.11.10.1-neoforge.jar"
+hash-format = "sha512"
+hash = "1548d629f562e245c37c0e6c09e7a7ae9710e4243761ecfa6bbe93249c3a35acfd9a7a22e3a53ee2c20ab094005a1d6bc9231c8e5a2aa42e4912a393210de924"
+
+[update]
+[update.modrinth]
+mod-id = "4zpLYYYu"
+version = "cJcBRNo5"

@@ -1,0 +1,13 @@
+name = "Craftable Horse Armour & Saddle [CHA&S]"
+filename = "chas-1.21-3.0.2-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fExf3hZa/versions/GYgK24o4/chas-1.21-3.0.2-neoforge.jar"
+hash-format = "sha512"
+hash = "c7ba9586224758bd40d654f05a520977add9fc8adbd4f0f76eec8660dbc28e81b2782ac8ef327d056549bc8dbcf1efbd77b6beb828e6f1016b4b12006cafd2ce"
+
+[update]
+[update.modrinth]
+mod-id = "fExf3hZa"
+version = "GYgK24o4"

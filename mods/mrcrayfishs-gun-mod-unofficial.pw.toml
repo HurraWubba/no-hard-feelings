@@ -1,0 +1,13 @@
+name = "MrCrayfish's Gun Mod [Unofficial]"
+filename = "CGM-Unofficial-1.4.22-NeoForge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "fadeb1a8d0a6ceac42dca858f48f819888d9697b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9915131
+project-id = 945471
