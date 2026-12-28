@@ -1,0 +1,13 @@
+name = "Create: Barrierworks - Shields for Aeronautics & Big Cannons "
+filename = "create-barrierworks-0.2.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c128cdd01aa7b62885791726c35089f3c88140a8"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10599471
+project-id = 1756378
