@@ -28,7 +28,7 @@ hash = "ddb2958831a764386246f5f292d811b2466bdc5d4beb719592944ccdb47f95a1"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
-hash = "ad5a4547cc86b4903c7e15535d76a776c658b692feb907ca9b435121c65876bb"
+hash = "6d85d8e3b340e67a2d0987dec52dec98e99af6a60182da941c1da116662fdfac"
 
 [[files]]
 file = "config/fancymenu/assets/menu-bg.png"
@@ -51,6 +51,22 @@ file = "config/fancymenu/assets/nhf-logo.png"
 hash = "ee9175305c07bc4d29df33108b17f4e120c68e155190c6bf8f7d248451b3c850"
 
 [[files]]
+file = "config/fancymenu/assets/nhf-slider-background.png"
+hash = "02ab1a6bd519dadba105c3d439b98093d277cb8b0b91d3dc4a258a4437a90efc"
+
+[[files]]
+file = "config/fancymenu/assets/nhf-slider-handle-hover.png"
+hash = "be2a098c7d54db49ddb1971afb6a54a32e24c6b34d8104de8fc0b8111f0d482b"
+
+[[files]]
+file = "config/fancymenu/assets/nhf-slider-handle-inactive.png"
+hash = "32c688b801c41b45a4cde5cb60ebe7bfc5d6d78554a65e60779c513942274543"
+
+[[files]]
+file = "config/fancymenu/assets/nhf-slider-handle-normal.png"
+hash = "7973488228680bc11a77847d2c02ae6c7b4ec5a670cba99604f3e5db79666b5f"
+
+[[files]]
 file = "config/fancymenu/assets/nhf-splash.png"
 hash = "e3b6f199661536e44188fdf7755f9570b501ed8afb2b6f813e6724cd24473f5d"
 
@@ -60,7 +76,7 @@ hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "03eece79d962df1cad653f7533486329ffb1abb25cfab36cac1b094c843c6161"
+hash = "a474ea7af5a5f1e5b18ebf6838cf75db9fbad4227460e4572f2bfd9838d276d9"
 
 [[files]]
 file = "config/fancymenu/customization/connect_screen_layout.txt"
@@ -88,7 +104,7 @@ hash = "7b8adf387c787506777f86e708f57369f5e447e3640f0e8d4d5ee769742af48e"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "8eb19f713b86aedfa55cc97fecb6e9556e11c68df981a57bba70d4c661a0d8dd"
+hash = "8883d378b0ef0f12393260aa2bbc6b8583313f5050add2efbfb8be68f1019376"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -100,7 +116,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "0169d6f7d2f239f3adcd3d3c528f92c9ddd163443b70712ffadb38ddefe28c5b"
+hash = "d45f79c38c317ff696583373d489c66018482f68e15af0dac4e603a6a848acd3"
 
 [[files]]
 file = "config/fancymenu/profile.json"
@@ -145,10 +161,6 @@ hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
 [[files]]
 file = "config/fancymenu/user_variables.db"
 hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
-
-[[files]]
-file = "config/fml.toml"
-hash = "c879030b2b24ad6171c3a97b5cf7f8a7f8456721741d283c71c98d61c304f941"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
