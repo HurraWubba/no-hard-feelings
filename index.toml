@@ -27,6 +27,130 @@ file = "config/createtweakedcontrollers-client.toml"
 hash = "ddb2958831a764386246f5f292d811b2466bdc5d4beb719592944ccdb47f95a1"
 
 [[files]]
+file = "config/drippyloadingscreen/options.txt"
+hash = "ad5a4547cc86b4903c7e15535d76a776c658b692feb907ca9b435121c65876bb"
+
+[[files]]
+file = "config/fancymenu/assets/menu-bg.png"
+hash = "76975c5adcdb3a9824af3fab62976053262b71d2e94245cfbf924ddf224b97ae"
+
+[[files]]
+file = "config/fancymenu/assets/nhf-button-hover.png"
+hash = "a72a4b3c2e581ba6045cc3d32feb84ab1e2a4eb70f59fd285bf03e8125411db4"
+
+[[files]]
+file = "config/fancymenu/assets/nhf-button-inactive.png"
+hash = "88cafb5bc6833646c4818e6bdad37129271124d29e851960fc6cbf85bc70f81c"
+
+[[files]]
+file = "config/fancymenu/assets/nhf-button-normal.png"
+hash = "e0311fc9bccd38bd76569f840700aeaa1bfeea301b014530b558440b535ca2ed"
+
+[[files]]
+file = "config/fancymenu/assets/nhf-logo.png"
+hash = "ee9175305c07bc4d29df33108b17f4e120c68e155190c6bf8f7d248451b3c850"
+
+[[files]]
+file = "config/fancymenu/assets/nhf-splash.png"
+hash = "e3b6f199661536e44188fdf7755f9570b501ed8afb2b6f813e6724cd24473f5d"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "03eece79d962df1cad653f7533486329ffb1abb25cfab36cac1b094c843c6161"
+
+[[files]]
+file = "config/fancymenu/customization/connect_screen_layout.txt"
+hash = "1376b407e8a5e750e35f7a0d231a18cc82e118992f4572c58afe3ee0c61cde40"
+
+[[files]]
+file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
+hash = "9517224f154af7ee99982b25a2bf382c805b93867b992094fe43eab21391c7e0"
+
+[[files]]
+file = "config/fancymenu/customization/generic_dirt_message_screen_layout.txt"
+hash = "20c7735b186503c525dd5048044f72a8cc1af01a9fd7bff8ed078d695505bc16"
+
+[[files]]
+file = "config/fancymenu/customization/level_loading_screen_layout.txt"
+hash = "4cfe191d6126381784a1234de5789d4b9657a39642c2827527cd74df779a8521"
+
+[[files]]
+file = "config/fancymenu/customization/progress_screen_layout.txt"
+hash = "899d22e8d00ad6d69f36aeed4ceb44720407ab41ede75a23f179f747ceddaf8f"
+
+[[files]]
+file = "config/fancymenu/customization/receiving_level_screen_layout.txt"
+hash = "7b8adf387c787506777f86e708f57369f5e447e3640f0e8d4d5ee769742af48e"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_layout.txt"
+hash = "8eb19f713b86aedfa55cc97fecb6e9556e11c68df981a57bba70d4c661a0d8dd"
+
+[[files]]
+file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+hash = "051d700ea7ff1bd626063d60f9a9cd65a0af1fed5903706d1e70fce20bcb2495"
+
+[[files]]
+file = "config/fancymenu/legacy_checklist.txt"
+hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "0169d6f7d2f239f3adcd3d3c528f92c9ddd163443b70712ffadb38ddefe28c5b"
+
+[[files]]
+file = "config/fancymenu/profile.json"
+hash = "40a13d30d76bb3bcda78a124d213d1dd7e59f9f4e71a101429f24047e52ef7a4"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cherry_blossom.json"
+hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cozy_campfire.json"
+hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark.json"
+hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark_high_contrast.json"
+hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light.json"
+hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light_high_contrast.json"
+hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
+
+[[files]]
+file = "config/fancymenu/ui_themes/pumpkin_soup.json"
+hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
+
+[[files]]
+file = "config/fancymenu/ui_themes/purple_void.json"
+hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
+
+[[files]]
+file = "config/fancymenu/ui_themes/spooky_season.json"
+hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+
+[[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+
+[[files]]
+file = "config/fml.toml"
+hash = "c879030b2b24ad6171c3a97b5cf7f8a7f8456721741d283c71c98d61c304f941"
+
+[[files]]
 file = "config/modernfix-mixins.properties"
 hash = "db70660c624ea97aefa00b8bd66e9dba2ea12e1aca4d7b95fc3fa2a56fb16273"
 
