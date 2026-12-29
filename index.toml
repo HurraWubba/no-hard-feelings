@@ -346,6 +346,16 @@ hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
 metafile = true
 
 [[files]]
+file = "mods/drippy-early-loading-module.pw.toml"
+hash = "afe16bf6f89be3a38a850be10cbbbb96b2e4cc19a4a58b83531e4f2c412f7aee"
+metafile = true
+
+[[files]]
+file = "mods/drippy-loading-screen.pw.toml"
+hash = "cabd578fee6a82cd569a918c99ac7621ccb3a28fb75f8e29b3c12795f91356c5"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
 metafile = true
@@ -398,6 +408,11 @@ metafile = true
 [[files]]
 file = "mods/fairylights.pw.toml"
 hash = "a545e104e9c54132fe064de7e97f9ffcd41787f2474e0486d523448d2f14b0e3"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "dbb62ffcdfe6b30267d22bba9e758a3d5c3a429cc75df5bc4ec7d85af2205a37"
 metafile = true
 
 [[files]]
@@ -516,6 +531,11 @@ hash = "239ce94d468f02f6ace4c69e171a5668138a143936e313992635cb3d2a2a5a8c"
 metafile = true
 
 [[files]]
+file = "mods/konkrete.pw.toml"
+hash = "054a1887da4f14b791910660a2a7a2035ac1382461b881a65fe07b224c03735f"
+metafile = true
+
+[[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "52be2f8af37fa9a10f817b3a676e56c9cdf33a3632048d8e922312878244b794"
 metafile = true
@@ -583,6 +603,11 @@ metafile = true
 [[files]]
 file = "mods/mekanism.pw.toml"
 hash = "22a4a8dafa79977f3459968c593fea7bc466c386e718b8bf6ca91a26f4b93909"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "d7ff27bf5e0c0bd5ede8303d5a41cec193f700292c78c86ad6812a5193f013d9"
 metafile = true
 
 [[files]]
