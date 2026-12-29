@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/aero_cam_sync-client.toml"
+hash = "43c766c084c6919984fbc5975c47e8565297781dd7f661503f59829cd3fc00fb"
+preserve = true
+
+[[files]]
 file = "config/alltheleaks.json"
 hash = "27b56b25d952c4181fe02529517372e7a6dd8d7fbdd42673a148a20400c480a0"
 
