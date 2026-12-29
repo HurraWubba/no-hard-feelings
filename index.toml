@@ -11,7 +11,7 @@ hash = "27b56b25d952c4181fe02529517372e7a6dd8d7fbdd42673a148a20400c480a0"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "4727d2fd894b100a489a0bc02264cf9a758393e48859332f2355166a401b482a"
+hash = "6d22e30a05c4e6b817118e717e5ee18d41704fb2c86b3d92e940985914b7d2d7"
 
 [[files]]
 file = "config/create-client.toml"
