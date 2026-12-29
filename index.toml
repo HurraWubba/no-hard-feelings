@@ -27,6 +27,62 @@ file = "config/createtweakedcontrollers-client.toml"
 hash = "ddb2958831a764386246f5f292d811b2466bdc5d4beb719592944ccdb47f95a1"
 
 [[files]]
+file = "config/defaultoptions/extra/config/iris.properties"
+hash = "04e8f902e61629f99092591490bf12874ec777f24e1eb29c83ad1e2cc19fc38a"
+
+[[files]]
+file = "config/defaultoptions/extra/config/sodium-extra-options.json"
+hash = "f2c66e7f2ebaa9b856b8887c3dc005377656ae1ea7497444cd5a4cbd4f78ac49"
+
+[[files]]
+file = "config/defaultoptions/extra/config/sodium-options.json"
+hash = "44478bef0973f1aa587c0493568a5cbc5426233b611f14bd2be489b5b862fa7f"
+
+[[files]]
+file = "config/defaultoptions/extra/journeymap/config/6.0/journeymap.core.config"
+hash = "4f3f0d8e2b07fb117ffe9e692969541d7721ebabb057aec3bfee02d5ce359b2f"
+
+[[files]]
+file = "config/defaultoptions/extra/journeymap/config/6.0/journeymap.fullmap.config"
+hash = "0d734a4c6dbed31ad67fab0a6db17700dd108002bd93902d8e179bf49157c47b"
+
+[[files]]
+file = "config/defaultoptions/extra/journeymap/config/6.0/journeymap.minimap.config"
+hash = "91ed3cc9dc42144c59a2245ad3fffa733a8adbc48c2016c113bd603519661c9c"
+
+[[files]]
+file = "config/defaultoptions/extra/journeymap/config/6.0/journeymap.minimap2.config"
+hash = "e31002d38b335317c508f32d3c7772f2410596fac8fc8c9ef41b38b62dfe2fb0"
+
+[[files]]
+file = "config/defaultoptions/extra/journeymap/config/6.0/journeymap.rendering.config"
+hash = "cb4c91982f5c770cb89f62ffb8272b9db980ddb3728c2c581899bbf1303a891d"
+
+[[files]]
+file = "config/defaultoptions/extra/journeymap/config/6.0/journeymap.topo.config"
+hash = "bfe720f5ebc0b94d9f57806cc8f88ca374981c18f162361726d75ef0bbcc200d"
+
+[[files]]
+file = "config/defaultoptions/extra/journeymap/config/6.0/journeymap.waypoint.config"
+hash = "c07455da9daf0b8f64668f1555c4d74663103a34b6a2917d5f8fcae509da9613"
+
+[[files]]
+file = "config/defaultoptions/extra/journeymap/config/6.0/journeymap.webmap.config"
+hash = "f4c9022a369f7a0118376027a1b5ac78f8560267f375b8c0c80ac39c28be9706"
+
+[[files]]
+file = "config/defaultoptions/extra/shaderpacks/ComplementaryReimagined_r5.10.1 + EuphoriaPatches_1.11.8.txt"
+hash = "5cb174e697a46d0e6531fd4005b9d99c5f42f22335fb30d8c0a64bb05e0ef1f8"
+
+[[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "f6441289c52fe39b18baae76595547c40c03259770326a964d7af0f582adc3a3"
+
+[[files]]
+file = "config/defaultoptions/options.txt"
+hash = "ca444e1d5c20064bf309f1a8132708b42421329326761d4c70a55c4baf572442"
+
+[[files]]
 file = "config/drippyloadingscreen/options.txt"
 hash = "65f5b4abd2b5f9fe2093ace6ad20e546a782060d5cab0b47e2a1ef6cb6f42ac0"
 
