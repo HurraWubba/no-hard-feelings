@@ -14,9 +14,17 @@ file = "config/bcc-common.toml"
 hash = "4727d2fd894b100a489a0bc02264cf9a758393e48859332f2355166a401b482a"
 
 [[files]]
+file = "config/create-client.toml"
+hash = "a24ca52e9c93885f97f5cea636b5f34fc7be72d800b20aee21ad4e9bc10b97dc"
+
+[[files]]
 file = "config/createschematichelper-client.toml"
 hash = "2a46158b731ab8c9b75bd50abc5c4307f7134fd07b8f115b5149edf60b675368"
 preserve = true
+
+[[files]]
+file = "config/createtweakedcontrollers-client.toml"
+hash = "ddb2958831a764386246f5f292d811b2466bdc5d4beb719592944ccdb47f95a1"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
