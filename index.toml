@@ -35,6 +35,10 @@ file = "config/moogs_structures.json"
 hash = "f719a535182deb894858d872b57ecbef23485edcbd2bf94ad819bc82d3d63ce3"
 
 [[files]]
+file = "config/supplementaries-client.toml"
+hash = "749f139a5e6654b7ff13aea9bc4d13c61694b3bfdc9cf05e4acd872205f3536d"
+
+[[files]]
 file = "config/wover/client.json"
 hash = "31bd20b0816bd8e393413d3278666a0a21e2d45b33fac5f60f17413f3afc7a26"
 
