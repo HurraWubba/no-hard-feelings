@@ -28,7 +28,7 @@ hash = "ddb2958831a764386246f5f292d811b2466bdc5d4beb719592944ccdb47f95a1"
 
 [[files]]
 file = "config/drippyloadingscreen/options.txt"
-hash = "6d85d8e3b340e67a2d0987dec52dec98e99af6a60182da941c1da116662fdfac"
+hash = "65f5b4abd2b5f9fe2093ace6ad20e546a782060d5cab0b47e2a1ef6cb6f42ac0"
 
 [[files]]
 file = "config/fancymenu/assets/menu-bg.png"
@@ -79,28 +79,8 @@ file = "config/fancymenu/customizablemenus.txt"
 hash = "a474ea7af5a5f1e5b18ebf6838cf75db9fbad4227460e4572f2bfd9838d276d9"
 
 [[files]]
-file = "config/fancymenu/customization/connect_screen_layout.txt"
-hash = "1376b407e8a5e750e35f7a0d231a18cc82e118992f4572c58afe3ee0c61cde40"
-
-[[files]]
 file = "config/fancymenu/customization/drippy_loading_overlay_layout.txt"
 hash = "9517224f154af7ee99982b25a2bf382c805b93867b992094fe43eab21391c7e0"
-
-[[files]]
-file = "config/fancymenu/customization/generic_dirt_message_screen_layout.txt"
-hash = "20c7735b186503c525dd5048044f72a8cc1af01a9fd7bff8ed078d695505bc16"
-
-[[files]]
-file = "config/fancymenu/customization/level_loading_screen_layout.txt"
-hash = "4cfe191d6126381784a1234de5789d4b9657a39642c2827527cd74df779a8521"
-
-[[files]]
-file = "config/fancymenu/customization/progress_screen_layout.txt"
-hash = "899d22e8d00ad6d69f36aeed4ceb44720407ab41ede75a23f179f747ceddaf8f"
-
-[[files]]
-file = "config/fancymenu/customization/receiving_level_screen_layout.txt"
-hash = "7b8adf387c787506777f86e708f57369f5e447e3640f0e8d4d5ee769742af48e"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
