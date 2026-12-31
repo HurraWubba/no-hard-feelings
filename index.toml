@@ -460,6 +460,11 @@ hash = "a0e9ff95570cd9af3374ca8b44aa095447baf94e565f46ae99819d52a9b48dc1"
 metafile = true
 
 [[files]]
+file = "mods/create-cablecars.pw.toml"
+hash = "3d5bba70cb7fb9e3b8f96aba90a77c7a4a68230cac0ee24c2ae59daf62ea9733"
+metafile = true
+
+[[files]]
 file = "mods/create-connected.pw.toml"
 hash = "9a8d8543f796a15a67f2e03acb9395cda6eadfe6d6a69a0e5cf479c60b3245ff"
 metafile = true
