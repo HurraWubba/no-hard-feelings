@@ -350,6 +350,10 @@ hash = "75ee5511e4bb37c0f13486e2a550bea43dcf630f38201b4c61a1ae284cbccf94"
 metafile = true
 
 [[files]]
+file = "mods/cablecars-gluefix-1.1.0.jar"
+hash = "ac96e3add7867a70a57648f501d066d36a844946e833e478b0a340c159021d53"
+
+[[files]]
 file = "mods/cha-s.pw.toml"
 hash = "d247225bc80093b39859cbaa9bd057ae4c9e97ad3afbbf574a3b04862a35d461"
 metafile = true
@@ -587,6 +591,11 @@ metafile = true
 [[files]]
 file = "mods/endrem.pw.toml"
 hash = "43e084efa5f7f4d41eb1c27c998029cf79d403549c8721e7621f650558f94c6e"
+metafile = true
+
+[[files]]
+file = "mods/etched.pw.toml"
+hash = "e542594c75eddafc1b72baebc82aa65ce2d8d791bc0ace17c731760bf30360b4"
 metafile = true
 
 [[files]]
