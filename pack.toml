@@ -1,12 +1,12 @@
 name = "No Hard Feelings"
 author = "HurraWubba"
-version = "1.0.0"
+version = "1.0.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "8bd55b3980a2798896148f59bc547bab719c7bcca84de3268c04c523c4e91b0e"
+hash = "c17f4e535275c171e7c6c68d737e23db0c2e7e4fa606b60ef86a0969e0f3da4f"
 
 [versions]
 minecraft = "1.21.1"

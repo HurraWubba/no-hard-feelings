@@ -11,7 +11,7 @@ hash = "27b56b25d952c4181fe02529517372e7a6dd8d7fbdd42673a148a20400c480a0"
 
 [[files]]
 file = "config/bcc-common.toml"
-hash = "ffffe075c1f777964e42648d9799be9413b8539d9022cf653b3a8f8ebc3aaba8"
+hash = "c39418aaaac6fc90b00063d63a645cbe1ba92d79050b32c2d751fae4b2dfd351"
 
 [[files]]
 file = "config/create-client.toml"
@@ -354,8 +354,8 @@ hash = "75ee5511e4bb37c0f13486e2a550bea43dcf630f38201b4c61a1ae284cbccf94"
 metafile = true
 
 [[files]]
-file = "mods/cablecars-gluefix-1.2.0.jar"
-hash = "105c66d85aaa64caabf7aa2a549d86026247d38a47fb96d22bbba13e13884319"
+file = "mods/cablecars-gluefix-1.3.0.jar"
+hash = "2a16a996fee75290c58136f073dc4eff65a5c74410a4cd2d3d92e119dfc748d3"
 
 [[files]]
 file = "mods/cha-s.pw.toml"
