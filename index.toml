@@ -215,6 +215,10 @@ file = "config/wover/client.json"
 hash = "31bd20b0816bd8e393413d3278666a0a21e2d45b33fac5f60f17413f3afc7a26"
 
 [[files]]
+file = "mods/MoreRedGhostFix-1.21.1-1.0.0.jar"
+hash = "7e6f2fb8bec3b6205a8596ba002694b8500eb8526dc1d3aa44e2ff32946aac52"
+
+[[files]]
 file = "mods/ae2.pw.toml"
 hash = "e5a4c0315e40bab4b2ba410dd5d2dd8b7662eaea525c1b2e6bebfa35fe3e71c7"
 metafile = true
@@ -350,8 +354,8 @@ hash = "75ee5511e4bb37c0f13486e2a550bea43dcf630f38201b4c61a1ae284cbccf94"
 metafile = true
 
 [[files]]
-file = "mods/cablecars-gluefix-1.1.0.jar"
-hash = "ac96e3add7867a70a57648f501d066d36a844946e833e478b0a340c159021d53"
+file = "mods/cablecars-gluefix-1.2.0.jar"
+hash = "105c66d85aaa64caabf7aa2a549d86026247d38a47fb96d22bbba13e13884319"
 
 [[files]]
 file = "mods/cha-s.pw.toml"
